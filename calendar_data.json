@@ -1,67 +1,67 @@
 {
-  "generated_at": "2026-12-17T01:11:04+00:00",
+  "generated_at": "2026-12-17T02:14:15+00:00",
   "properties": [
     {
       "name": "18 Coopers Vantage",
       "events": [
         {
-          "uid": "04118a44-aa96-452b-8bbc-094e276aeb79",
+          "uid": "db4026f4-79ec-4e90-b4ed-de02874b1bf2",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-26",
           "end": "2026-10-29"
         },
         {
-          "uid": "0fdbcf1a-0cb7-4ba9-b119-2d560ab43cad",
+          "uid": "f3adb9d3-d8a1-440c-b03e-5b5e7ec038d1",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-10-30",
           "end": "2026-11-05"
         },
         {
-          "uid": "d73ee51c-f60d-4f35-8506-0ee7ea68cafd",
+          "uid": "3df8bfa4-c0b8-4017-bd0c-6cb7ac573a69",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-06",
           "end": "2026-11-08"
         },
         {
-          "uid": "7c132f4f-979f-41c6-87fd-36e5c1fe8a7e",
+          "uid": "20050fab-293b-41a7-8914-25982b47e21c",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-13",
           "end": "2026-11-16"
         },
         {
-          "uid": "79cce644-f568-47d3-add3-7f6e9eed4be0",
+          "uid": "43baa065-08cf-4a02-8fe6-0ddbc0073c72",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-24",
           "end": "2026-11-30"
         },
         {
-          "uid": "bd568b51-2e13-45eb-9059-9f01823bf19e",
+          "uid": "dec9194a-6ffa-43c5-a5b7-2b5fee13ffd2",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-11",
           "end": "2026-12-13"
         },
         {
-          "uid": "c56f930a-3af8-4d27-8728-b3317fa708dd",
+          "uid": "e03559b5-fa1b-4431-9e3b-88403885f3c5",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-17",
           "end": "2026-12-20"
         },
         {
-          "uid": "e8c09607-0fb6-49e0-abcc-4a6c9e27c8a7",
+          "uid": "40d83df3-bae5-4b4e-ae72-6d30460e1042",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-23",
           "end": "2026-12-27"
         },
         {
-          "uid": "9b6ae7d5-02ce-4bf0-ba50-0576706a0b4f",
+          "uid": "983bb11e-f1c8-4e7d-8317-189c2c6f4f26",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-28",
@@ -73,56 +73,63 @@
       "name": "26 Pine Siskin",
       "events": [
         {
-          "uid": "cec6e3b8-328f-43bb-a73c-b2a2ffad80e3",
+          "uid": "ffe41cc2-56c9-4822-92b6-6f7f8e2a2e89",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-10",
           "end": "2026-11-13"
         },
         {
-          "uid": "d1bda437-6dae-421f-97fc-35a051cbf70c",
+          "uid": "3d1dd2e5-9d62-41b0-b02b-122c22b874f3",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-19",
           "end": "2026-11-22"
         },
         {
-          "uid": "ddb16aa3-e905-431f-aaf5-b797c477110d",
+          "uid": "09d73df4-8dab-4908-9eac-0fc843cbaf3b",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-25",
           "end": "2026-11-29"
         },
         {
-          "uid": "f993c4f3-33df-47c5-8abf-7f11ef9cdbb4",
+          "uid": "bd7904ca-5ef1-4a2f-abc3-a2d4c1206da2",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-12-01",
           "end": "2026-12-04"
         },
         {
-          "uid": "c90b8cf1-0eb6-4ddc-a24a-041d0fb18fa5",
+          "uid": "9e2e3d5d-ace6-4ecf-9873-dff0efe0b150",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-12",
           "end": "2026-12-14"
         },
         {
-          "uid": "4eb4adec-fffb-4132-b815-d632893681d1",
+          "uid": "d7cc0618-4b0b-4c44-848f-8496fb1c99d9",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-21",
           "end": "2026-12-26"
         },
         {
-          "uid": "15edd2e3-7766-4e19-a5ca-6fbb8dca748e",
+          "uid": "0c26ecc2-4c23-4285-bfe2-c640cc5788ec",
+          "summary": "Reservation",
+          "type": "reservation",
+          "start": "2026-12-30",
+          "end": "2027-01-03"
+        },
+        {
+          "uid": "0eeb14d2-3e21-4129-9c53-c6ac4a2489d3",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-23",
           "end": "2027-01-26"
         },
         {
-          "uid": "e2d0a0f1-d8d9-409c-96a7-0c70bad03daa",
+          "uid": "331efe4c-482a-43b9-8352-939091d90dff",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-03-18",
@@ -134,161 +141,161 @@
       "name": "59 Oak Lane",
       "events": [
         {
-          "uid": "84d9bf34-fbff-4c2b-936d-3ec08c4e189e",
+          "uid": "6c300f97-dadb-496a-8358-4ccfeeb13a57",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-06-01",
           "end": "2026-09-11"
         },
         {
-          "uid": "897dba85-905e-48fe-bcc9-25e73807e26a",
+          "uid": "ab9a2d04-3dd0-433d-981c-368dc313b29a",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-18",
           "end": "2026-09-20"
         },
         {
-          "uid": "c6ee1f1b-16a4-4302-a839-387fcab21d70",
+          "uid": "a11887a1-e804-4666-b579-20f61d30aa0b",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-25",
           "end": "2026-09-27"
         },
         {
-          "uid": "4338f26a-7571-46ac-b6b6-846bd728b666",
+          "uid": "f425240d-914a-473a-8be3-0f1712ed1350",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-02",
           "end": "2026-10-04"
         },
         {
-          "uid": "955ef6a0-4ef5-4663-a7b3-318578d91d44",
+          "uid": "95eceb7c-36f4-463a-83bc-fe4ed786750d",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-10",
           "end": "2026-10-13"
         },
         {
-          "uid": "b7b04768-2cd8-4b92-b6ef-7318bea4328f",
+          "uid": "abc3f67e-3ea2-4d77-af4f-275e210eaa73",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-15",
           "end": "2026-10-18"
         },
         {
-          "uid": "093eb9dc-9497-41ee-b401-f1ac2e58d385",
+          "uid": "010852dd-e5b9-413a-8239-285cb0382dc9",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-10-18",
           "end": "2026-10-19"
         },
         {
-          "uid": "08a751f2-2eb3-4c26-a71e-5f04a6fedd44",
+          "uid": "fc868bd0-31b5-4148-8007-9fded5d989b1",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-22",
           "end": "2026-10-25"
         },
         {
-          "uid": "7ea7d03b-cc72-4a8e-a2d4-7f4fd7f441c8",
+          "uid": "29585031-1ca0-4717-8ec5-f8d80af3284c",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-28",
           "end": "2026-10-31"
         },
         {
-          "uid": "e01ed130-2a6b-4b50-9c0e-18cefd3b3122",
+          "uid": "a2e33f21-b0d9-45bb-85ed-1dce42709f77",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-31",
           "end": "2026-11-02"
         },
         {
-          "uid": "cd7eb846-7cab-45a1-892e-d2e016b5e38c",
+          "uid": "1fa0900b-62b4-46bc-bfad-141ede8641eb",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-06",
           "end": "2026-11-08"
         },
         {
-          "uid": "ed6405d8-39ab-4b2f-ba54-4395f53ab852",
+          "uid": "a6544eba-2957-4d67-8a08-d9c60d3f9594",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-08",
           "end": "2026-11-10"
         },
         {
-          "uid": "2603a7fd-33c4-4919-91f1-99ec33b13b96",
+          "uid": "6636bc24-2f2d-4c6b-81a0-2335a2c8cac0",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-12",
           "end": "2026-11-14"
         },
         {
-          "uid": "149d4d3e-a2ba-49c5-b2bf-d3c9070d8057",
+          "uid": "c551a54e-427e-4ce9-8c91-1c1243d6c31d",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-14",
           "end": "2026-11-16"
         },
         {
-          "uid": "08a4a833-3ac5-4bb2-ab37-3febbbccb4af",
+          "uid": "ea89b09b-6814-41ef-8257-7f363747af5e",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-21",
           "end": "2026-11-28"
         },
         {
-          "uid": "1d252c8c-92fa-419d-abeb-92d98f3d0c03",
+          "uid": "41201775-915d-443f-aa65-6afa5b93d623",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-11",
           "end": "2026-12-13"
         },
         {
-          "uid": "3aa1a3c4-bd7f-42cc-a824-b56e1fd21f25",
+          "uid": "4664c827-3b54-4d51-9e59-415b510b29fd",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-24",
           "end": "2026-12-27"
         },
         {
-          "uid": "3e4a0e4f-2ccd-48cc-975d-b7de44f213a0",
+          "uid": "ea12abfc-d698-42a6-abb1-b90fa4d96ae5",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-29",
           "end": "2027-01-01"
         },
         {
-          "uid": "a98d777d-a181-45f0-9a2b-ee27970d84f9",
+          "uid": "131f6542-0c24-4722-98e9-4ee6127d991d",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-07",
           "end": "2027-01-09"
         },
         {
-          "uid": "1e8da114-3340-45f0-9aa5-1c80acfb1282",
+          "uid": "86ad6c4c-1c70-4546-ad43-f6d0bd0c9559",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-15",
           "end": "2027-01-18"
         },
         {
-          "uid": "0c503c3a-ad4c-4187-91b0-086795a2aff8",
+          "uid": "869995a4-14fb-4d91-9a7f-101b01982e63",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-21",
           "end": "2027-01-24"
         },
         {
-          "uid": "91509d66-f602-466b-bc44-e1fac86c5950",
+          "uid": "a3888513-ea7c-4f47-adb6-cbdbd07de56d",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2027-02-26",
           "end": "2027-02-28"
         },
         {
-          "uid": "c6773401-5f26-4262-9604-c3d1159d11b9",
+          "uid": "e1429aee-4a23-4bd7-a39f-a6d8e164a0e5",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-05-06",
@@ -300,175 +307,175 @@
       "name": "67 Squirrel Tree Ln",
       "events": [
         {
-          "uid": "e7e8cfb7-254a-4fa7-8c5f-e03e72bc01f3",
+          "uid": "f4f00e75-3814-447b-a208-6c62f3993d7e",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-07",
           "end": "2026-06-13"
         },
         {
-          "uid": "e33b2204-0d88-4216-a11e-90b4c99689d8",
+          "uid": "5348729c-b05d-4d11-9171-ff7eb02ef465",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-20",
           "end": "2026-08-01"
         },
         {
-          "uid": "87974152-05b0-4921-8731-4a9dfb729d53",
+          "uid": "232e5053-6405-4842-86d8-c13fce6dfcd7",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-20",
           "end": "2026-08-23"
         },
         {
-          "uid": "7ab28423-8b24-4b05-816f-ac582a307c68",
+          "uid": "c9fdf82c-8d9a-4bbe-9670-df940b1e3469",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-25",
           "end": "2026-08-27"
         },
         {
-          "uid": "c246ec8a-37f2-48c5-98ef-0cb3a929912a",
+          "uid": "b28d1d4c-b6f5-4122-b143-8c275e4a501b",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-27",
           "end": "2026-08-30"
         },
         {
-          "uid": "1f5658e8-7a59-4405-ad20-2a8853a93fd5",
+          "uid": "cb138a2b-477a-4eba-a530-0801600f09d2",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-03",
           "end": "2026-09-07"
         },
         {
-          "uid": "5727e71e-560c-4282-b620-ccd43484f089",
+          "uid": "57533411-416e-4480-a673-327b206fcf3e",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-18",
           "end": "2026-09-20"
         },
         {
-          "uid": "8e53633d-a4f1-4433-84ce-970a4300e28d",
+          "uid": "1e475d4f-b106-4078-a37f-f5a108956756",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-25",
           "end": "2026-09-27"
         },
         {
-          "uid": "891179a8-a3e6-491e-b84e-ddda008e5502",
+          "uid": "03f24048-509b-4a81-a4c3-3017f93b0b3b",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-01",
           "end": "2026-10-04"
         },
         {
-          "uid": "9d3d5ce2-1bfa-4438-abf6-f199f7344295",
+          "uid": "7574814a-59d1-4d10-bba4-c2e0dd83ef09",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-09",
           "end": "2026-10-12"
         },
         {
-          "uid": "c23ae353-b076-4fa7-95ea-961db5c932e3",
+          "uid": "27c98c82-bc20-4604-9d94-2a87523fc717",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-16",
           "end": "2026-10-18"
         },
         {
-          "uid": "0ef6ff64-8bbc-497d-b353-8c6975773200",
+          "uid": "de058c86-173c-4541-bdcc-7f09d341f33d",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-23",
           "end": "2026-10-26"
         },
         {
-          "uid": "a0ee2bf5-6fbb-42e6-9449-00d9cda2f3d8",
+          "uid": "fa8c7bd5-4a51-43e2-a3bd-3c94963cdac3",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-30",
           "end": "2026-11-01"
         },
         {
-          "uid": "9407311e-dac3-4562-af8d-99f0465bdfc3",
+          "uid": "c63aba4e-a0ba-4283-881c-5c16790b3bb4",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-06",
           "end": "2026-11-08"
         },
         {
-          "uid": "448485d4-2a33-4684-9e6a-7c2abf6f2035",
+          "uid": "724fe349-4677-4e0d-a232-e3a244ffa178",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-13",
           "end": "2026-11-15"
         },
         {
-          "uid": "d646c074-5751-4279-9bb2-30e699d21e10",
+          "uid": "3a1ddb2e-2220-476f-a36b-b8cea0bf066d",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-21",
           "end": "2026-11-28"
         },
         {
-          "uid": "c902c2c1-e1f4-4a62-bc66-1fe13feed10c",
+          "uid": "6c9434be-d346-4b09-a55f-c7a8b86e3282",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-03",
           "end": "2026-12-08"
         },
         {
-          "uid": "c5f63aff-eeec-4321-9dd1-7c2447174e92",
+          "uid": "1d96468a-698b-4e0b-8b5b-2647de990501",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-11",
           "end": "2026-12-13"
         },
         {
-          "uid": "6fff827e-41ca-43ef-99d9-86580bec74ba",
+          "uid": "f46eb981-1337-49e2-ad83-d313327c289e",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-16",
           "end": "2026-12-23"
         },
         {
-          "uid": "4ae8eb53-d92d-479f-8183-a4a3b50573cb",
+          "uid": "32324927-df47-4f7f-a71f-62fcb65914c6",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-23",
           "end": "2026-12-27"
         },
         {
-          "uid": "5556cf79-3774-435a-aeda-3300595450bf",
+          "uid": "67e7c851-79da-4818-a0d7-2453e579b8ec",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-27",
           "end": "2026-12-31"
         },
         {
-          "uid": "a6415241-9c0c-4407-803a-4587f2a7f7c3",
+          "uid": "a6933320-3a9f-404a-b3cd-ca347facf82d",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-22",
           "end": "2027-01-26"
         },
         {
-          "uid": "2be6600e-7a6f-4c13-9263-5f8b95d8733f",
+          "uid": "66848939-d67b-4c90-b629-fd894335dd7f",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-28",
           "end": "2027-01-31"
         },
         {
-          "uid": "459369b4-46ff-4fbd-8e42-d6de044d8fff",
+          "uid": "e9795903-0ef0-4e86-94f6-545e618a6519",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-06",
           "end": "2027-02-10"
         },
         {
-          "uid": "82e2b96f-3658-434d-9e3a-8310cc8dcc81",
+          "uid": "63fd0a89-9995-4293-9c3c-b40badefaa20",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-12",
@@ -480,98 +487,98 @@
       "name": "93 N Forest Drive",
       "events": [
         {
-          "uid": "6cfbae53-0913-427d-bbb6-77549b40a8bc",
+          "uid": "6eea507e-2216-4cef-958c-117ccf3b532c",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-09-18",
           "end": "2026-10-02"
         },
         {
-          "uid": "17551c85-860b-48be-a9e4-df46d8752189",
+          "uid": "62e7e69c-854e-4bb0-bd6f-b31387a9c562",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-09",
           "end": "2026-10-12"
         },
         {
-          "uid": "f83f4593-6407-4964-aada-ce7d957199f8",
+          "uid": "8c985d9c-c338-4ad9-b4ea-6191c11ce832",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-15",
           "end": "2026-10-18"
         },
         {
-          "uid": "af77a770-353f-45bf-befe-ab2ffd7a3864",
+          "uid": "93c7b47f-f04d-44ed-9100-2e46af1c911d",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-10-18",
           "end": "2026-10-19"
         },
         {
-          "uid": "8aae2377-4b9d-46d1-b68d-88cc00cc6a49",
+          "uid": "a26af590-9cea-47c6-b781-17c43ee650ce",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-23",
           "end": "2026-10-25"
         },
         {
-          "uid": "d2331784-07a7-40be-a2f6-62460c5e247a",
+          "uid": "e8fa1487-55b4-428f-9d04-2b7533df2da8",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-06",
           "end": "2026-11-08"
         },
         {
-          "uid": "5ad0e3a3-5d0b-41a3-b33c-6b40200ac366",
+          "uid": "64eab6ce-7fd1-4a3b-a74a-42778ec448b3",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-26",
           "end": "2026-11-29"
         },
         {
-          "uid": "5002d3ec-5a95-4e61-966a-100da9908ac8",
+          "uid": "5ea32ee5-db31-4f6a-9c32-ca2355ae3848",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-12-18",
           "end": "2026-12-22"
         },
         {
-          "uid": "ded23d4e-c875-40d1-9fbf-117c3b7ac6e3",
+          "uid": "ed1589b3-a036-450b-b2b2-90433b035e33",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-29",
           "end": "2027-01-03"
         },
         {
-          "uid": "73c3633c-de15-4123-ad63-83a6ecf22731",
+          "uid": "b69a7faf-c84f-45d1-ba84-dcbc23d3d69e",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2027-01-29",
           "end": "2027-02-01"
         },
         {
-          "uid": "0cd32db7-8097-4de4-8849-86a81ff92717",
+          "uid": "bb4a7f35-5178-4d20-94d0-97fd47ef1bf1",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2027-02-05",
           "end": "2027-02-08"
         },
         {
-          "uid": "f3f0a065-1ede-4ed2-828e-30d0bf8fca27",
+          "uid": "8f4c97b0-d4e6-4176-af7f-9c53b323405b",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2027-02-19",
           "end": "2027-02-21"
         },
         {
-          "uid": "c6d30c1b-e523-4248-b63e-7bcfff8f1438",
+          "uid": "a1a4e916-9cc2-4728-9c7d-953bdc08c466",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2027-03-05",
           "end": "2027-03-07"
         },
         {
-          "uid": "3a59540d-da9e-46e0-8d7b-d5925cdb3006",
+          "uid": "4b771a2d-2ed2-4c2e-ab28-40f19f4b2dbf",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2027-05-13",
@@ -583,175 +590,175 @@
       "name": "111 Eagles",
       "events": [
         {
-          "uid": "bf0e1da5-0dff-4137-bb64-c45dee3401a9",
+          "uid": "41c78675-5d0b-4778-8041-3fde07d997d7",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-09",
           "end": "2026-06-11"
         },
         {
-          "uid": "07aeb5a0-330e-4287-9289-891cfb0a778b",
+          "uid": "2b6332d3-1907-4bdb-b815-cabe47167374",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-11",
           "end": "2026-06-14"
         },
         {
-          "uid": "4b595135-6341-4ab7-ae21-fc1d29dd0e7a",
+          "uid": "e457feca-fd62-4ac3-9e9d-3e0857197aad",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-17",
           "end": "2026-06-20"
         },
         {
-          "uid": "d27d0e9f-1454-4d2d-8b9e-2f53b30c0d26",
+          "uid": "0d7437af-f027-449c-9e34-833b288a7f11",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-22",
           "end": "2026-06-25"
         },
         {
-          "uid": "0cd15866-2246-4136-8b4c-3f43d8a55d88",
+          "uid": "17ddfbe9-5114-435e-a37f-52dfbe6a9328",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-25",
           "end": "2026-06-28"
         },
         {
-          "uid": "2ff29f05-7f92-4592-a00d-fcf220eeeb8f",
+          "uid": "5a26c0ef-e5b3-407d-ba19-b96c4f582717",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-07-03",
           "end": "2026-07-06"
         },
         {
-          "uid": "2173c7b7-e733-4ef1-bfb0-771326b4669b",
+          "uid": "e66902ad-eda5-4be9-8aad-08688b6fde64",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-07-08",
           "end": "2026-07-27"
         },
         {
-          "uid": "80495e30-6dab-4511-b101-7e11795d3b3e",
+          "uid": "606895b5-2d3a-42f4-bb23-cb7771d95998",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-02",
           "end": "2026-08-09"
         },
         {
-          "uid": "84e14ad3-555d-4ca4-b08f-0f0cd07ec5e1",
+          "uid": "bf6c06b7-f1ca-4f1a-acc0-71a2b30a5034",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-19",
           "end": "2026-08-23"
         },
         {
-          "uid": "d90f7384-16e5-4a43-8ddc-a0b251fde9a0",
+          "uid": "aea382d5-229f-4d12-8c30-19d0f621dfb0",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-28",
           "end": "2026-08-31"
         },
         {
-          "uid": "86178663-bdc5-4844-8a96-7b4d3d6e5538",
+          "uid": "613f2a51-400c-4e2c-9f16-816072f8ac58",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-05",
           "end": "2026-09-07"
         },
         {
-          "uid": "426dca34-c688-4a52-a21c-08606f6464d2",
+          "uid": "6570bbc2-3d85-4694-a6fb-8dead4f1faed",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-09-25",
           "end": "2026-09-27"
         },
         {
-          "uid": "a4239ffe-6bd0-4be4-8d05-67074c9d8470",
+          "uid": "ee512819-1043-45e5-b418-1cc168ee81a3",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-30",
           "end": "2026-10-04"
         },
         {
-          "uid": "dd702a8d-a52d-4019-98f7-5891a9bc17c3",
+          "uid": "e5f21b56-3e69-4e3a-8567-d73d1ac76ccb",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-08",
           "end": "2026-10-10"
         },
         {
-          "uid": "b883229c-8280-4785-9dbc-1726bed318a3",
+          "uid": "cf5cc3bd-2305-463e-b273-6d59ce8ee94d",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-10",
           "end": "2026-10-24"
         },
         {
-          "uid": "5f986e50-4bfc-46e0-96c7-88adb6f6074f",
+          "uid": "07d07554-16d4-4b41-ad6e-eaed56482552",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-24",
           "end": "2026-10-26"
         },
         {
-          "uid": "4ee78a65-99f1-4b49-a0ad-02e95b44c298",
+          "uid": "bb2061e0-2a03-4e18-bc3e-0618032daa5f",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-10-26",
           "end": "2026-10-29"
         },
         {
-          "uid": "18af4894-3a7f-4705-a043-ad6d0a95f156",
+          "uid": "66e0d3b5-11f0-4650-97e2-eec83ce85754",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-29",
           "end": "2026-11-02"
         },
         {
-          "uid": "7e6142ea-5a8f-4d99-86f5-9af500a527c9",
+          "uid": "188c8657-c09a-4046-940a-962c9fb3914a",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-07",
           "end": "2026-12-06"
         },
         {
-          "uid": "50f21ab2-3fb3-4345-be02-5b3fbaf04c2c",
+          "uid": "bca2b189-cff5-4b3f-aa63-c909e66b7965",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-24",
           "end": "2026-12-27"
         },
         {
-          "uid": "8a88c3e6-665d-45a1-bc3c-8452c080a42a",
+          "uid": "cb1ef974-e68c-4358-8a5e-499cc3cbb1c3",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-28",
           "end": "2027-01-02"
         },
         {
-          "uid": "c66780ff-04df-4556-ad5e-a99693dfe375",
+          "uid": "768be4b7-d753-46bd-8209-cb03cdf70a78",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-08",
           "end": "2027-01-12"
         },
         {
-          "uid": "3514939f-acf0-4ff7-bed1-314d618ecf57",
+          "uid": "9049c073-d03a-4b47-afcd-60794c6ba27d",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-23",
           "end": "2027-01-25"
         },
         {
-          "uid": "cfc7362f-e287-42a5-bc30-ecd687a9859f",
+          "uid": "ec3689f5-56c0-4558-b331-987d50356f07",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-27",
           "end": "2027-01-30"
         },
         {
-          "uid": "4af8f83e-0ea0-4646-b1f9-5b252e724be5",
+          "uid": "e6f4e3a8-a25d-44fb-b2c9-5ecc56263c2e",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2027-02-05",
@@ -763,252 +770,252 @@
       "name": "119 Pedlars Point",
       "events": [
         {
-          "uid": "5eb0c855-0772-410a-bdfd-d4740375767b",
+          "uid": "b8a16809-defe-4f26-a0d2-48d4c8cec0a3",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-07-02",
           "end": "2026-07-05"
         },
         {
-          "uid": "bb413242-508c-46a0-8920-cf838420a341",
+          "uid": "67bb5c3c-c9a5-499c-ae0f-ea6e4d63533f",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-07-10",
           "end": "2026-07-15"
         },
         {
-          "uid": "50570613-e7a6-4670-86b9-f305ff7f9eab",
+          "uid": "47e054d8-07db-4790-8236-47a64e085187",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-07-18",
           "end": "2026-07-25"
         },
         {
-          "uid": "1ecbb8f7-d81e-4993-9378-21a4a09b003d",
+          "uid": "efd63b12-fbe6-4c9d-948a-4a73f87a28ab",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-07-31",
           "end": "2026-08-05"
         },
         {
-          "uid": "6c2beb20-eaef-4b60-8a71-952a47d4bfe0",
+          "uid": "60382ba2-1eea-4799-868b-70b26854f411",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-06",
           "end": "2026-08-09"
         },
         {
-          "uid": "ed7acf20-9cd9-411c-ace7-42f4e730917b",
+          "uid": "ae72345e-51c5-41b2-afcc-0a45c7cb7c54",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-14",
           "end": "2026-08-17"
         },
         {
-          "uid": "991b9edf-c622-4345-8f5a-6860ba03e0f9",
+          "uid": "20cf5e19-d5d5-487e-9278-cb9c66c12004",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-21",
           "end": "2026-08-23"
         },
         {
-          "uid": "e4824a7e-b7ad-4bf5-b38d-d0135a521519",
+          "uid": "731b2ef3-1937-40d5-bb10-b1f95ceec4fa",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-04",
           "end": "2026-09-07"
         },
         {
-          "uid": "9a95d00b-d29e-4e2b-9c60-633c2eb86695",
+          "uid": "7d67898f-555b-482f-b808-b25962f989df",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-11",
           "end": "2026-09-13"
         },
         {
-          "uid": "2eb83dab-02e6-4107-b757-0a191d59ed69",
+          "uid": "840804d6-c3fb-48b6-a7e1-557a4dbff405",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-18",
           "end": "2026-09-22"
         },
         {
-          "uid": "fe9c5080-9dc6-4830-b8ef-90f93905d239",
+          "uid": "c27bf3c5-e67d-46d2-b7c6-b097c16e003a",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-25",
           "end": "2026-09-27"
         },
         {
-          "uid": "fd552ffd-a945-4b13-8e36-14a796704319",
+          "uid": "7eed6f05-0fb3-4712-8a3a-71c5ee125c01",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-02",
           "end": "2026-10-06"
         },
         {
-          "uid": "4b702073-6929-4dcd-8c9b-65d650092c12",
+          "uid": "6c593dbc-48cf-443a-8c5d-566a76170958",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-07",
           "end": "2026-10-11"
         },
         {
-          "uid": "a4821399-dc30-4d0c-a591-14cffd8d21b7",
+          "uid": "170b8723-dbcd-4169-bd34-ec8d244faca3",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-15",
           "end": "2026-10-18"
         },
         {
-          "uid": "a1a8bfd5-59ad-4fe3-acb5-f14eb9752454",
+          "uid": "f16b7f4c-d67f-4947-a8ab-b35711270c1a",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-10-18",
           "end": "2026-10-19"
         },
         {
-          "uid": "17041fe4-ca9e-4780-98c6-08c2eb4e23f6",
+          "uid": "8b8291a8-cf98-4051-9eb4-f8b4ac97651b",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-19",
           "end": "2026-10-21"
         },
         {
-          "uid": "c560ff79-8e9d-4eed-93ef-e185b66c4338",
+          "uid": "467f534f-89eb-48b9-b2b2-c85c3fa39364",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-23",
           "end": "2026-10-26"
         },
         {
-          "uid": "d99aec27-2bd0-4863-9d27-352a7271e353",
+          "uid": "6c529db9-362d-4793-bdc7-18ec43ae728a",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-10-27",
           "end": "2026-10-30"
         },
         {
-          "uid": "737700cb-5b3e-42af-8943-9a6a67b2777f",
+          "uid": "dd32c10b-9708-4b2c-a1ed-a97a61847d92",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-06",
           "end": "2026-11-08"
         },
         {
-          "uid": "c450b408-f990-47a6-8cad-8fae61a91dad",
+          "uid": "d5f24f1b-3e23-45bc-89fb-b61b2bd8a693",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-13",
           "end": "2026-11-15"
         },
         {
-          "uid": "b65466c0-f7cc-4421-a885-2505efc1fca0",
+          "uid": "3b5e5362-1f2b-4171-a9cf-829f9df9abd1",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-20",
           "end": "2026-11-23"
         },
         {
-          "uid": "9923b67a-2c2b-43c3-a485-0dcf9519fdaf",
+          "uid": "5465da74-b2a3-42ae-a1dd-1a307778bc89",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-24",
           "end": "2026-11-28"
         },
         {
-          "uid": "d1200a60-5eb0-4b34-b6da-4535ceafbc1d",
+          "uid": "97841c87-7a4d-4e03-bfdc-85c5b7bd4050",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-04",
           "end": "2026-12-06"
         },
         {
-          "uid": "d831521a-7148-425e-8d17-357ba70a70dc",
+          "uid": "4a37e7b8-4b99-4a3e-98d7-de0398e28b6b",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-11",
           "end": "2026-12-13"
         },
         {
-          "uid": "386bb671-b30d-41d0-b21c-dbd38b6e202c",
+          "uid": "b473d48e-16c5-4d4e-a129-c0cd0e87f1c7",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-17",
           "end": "2026-12-20"
         },
         {
-          "uid": "418383d4-1727-4628-813a-9a1595c36b5a",
+          "uid": "3b5b430f-3590-4cef-bb2b-d43e97d6d3e1",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-23",
           "end": "2026-12-27"
         },
         {
-          "uid": "c1bd5c65-a1dd-4dcd-b9b3-cbe3882a87d4",
+          "uid": "56ed4018-5d61-408d-9ca2-3f61de9782a1",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-27",
           "end": "2026-12-30"
         },
         {
-          "uid": "e2437160-f375-490b-b6ae-f8832e42b747",
+          "uid": "9744fc24-0311-4284-adc2-ac7d5c040250",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-30",
           "end": "2027-01-03"
         },
         {
-          "uid": "27229afd-ac04-4db1-b297-5bb34c95dc68",
+          "uid": "58be7d96-fbda-45b9-a2d5-0982433c6732",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-08",
           "end": "2027-01-10"
         },
         {
-          "uid": "1353d3e0-e98e-4332-94a6-35b10be832a5",
+          "uid": "c1f30892-fe97-42aa-af51-16e2bd957fb0",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-16",
           "end": "2027-01-18"
         },
         {
-          "uid": "a2697c30-0954-4bbe-9b60-0fdedc75573a",
+          "uid": "47aafccb-0306-4c9d-8109-d5ed606c8c1c",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-22",
           "end": "2027-01-24"
         },
         {
-          "uid": "e9d7e58f-88be-46d8-805a-50368b396057",
+          "uid": "e3e26bed-b209-4114-b527-7d40d27edab2",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-28",
           "end": "2027-02-02"
         },
         {
-          "uid": "eb1b318b-d5ec-474e-96df-dc5cad561cfe",
+          "uid": "ca98c150-b94e-4a01-91ab-a04478f3f965",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-05",
           "end": "2027-02-09"
         },
         {
-          "uid": "58f8fcb8-3585-404d-8641-22d5fdfff3e2",
+          "uid": "21676ec6-9194-4a8b-b825-0a46085e47c0",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-19",
           "end": "2027-02-22"
         },
         {
-          "uid": "5694ba2f-dfbe-495b-a6cc-6af536cba29e",
+          "uid": "bb3260fd-9405-46a7-8851-ef49191221ec",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-03-18",
           "end": "2027-03-21"
         },
         {
-          "uid": "bda71895-9f25-4a3e-933c-413e42d73aa3",
+          "uid": "d77dc94b-8453-4df7-90f3-4dcd978c82ce",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-05-29",
@@ -1020,154 +1027,154 @@
       "name": "142 Eagles",
       "events": [
         {
-          "uid": "95fad65d-0aca-4838-87cf-f22dd1a6a428",
+          "uid": "0a26c81a-0003-43cd-a3c3-4ac8e9a19843",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-09-18",
           "end": "2026-10-02"
         },
         {
-          "uid": "29d42117-c233-40a5-8ca1-90f15c9de9f6",
+          "uid": "732d8c40-5066-4eaa-a062-0b48b7c59932",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-02",
           "end": "2026-10-04"
         },
         {
-          "uid": "1d1b1c57-a1dc-4eca-acdf-affb631c4a55",
+          "uid": "b5553fc9-09f6-472a-85bc-00b254b8afbf",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-09",
           "end": "2026-10-11"
         },
         {
-          "uid": "f0c3b686-f38f-4bad-8e3f-d0dd6b4ae019",
+          "uid": "1052005a-5576-410b-9537-1a152c324b42",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-16",
           "end": "2026-10-18"
         },
         {
-          "uid": "3ae8e4db-0213-4353-ab25-1dad28aad16b",
+          "uid": "d22d26a1-7370-4fbb-b4c5-06d5f502c3eb",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-20",
           "end": "2026-10-23"
         },
         {
-          "uid": "b42b72fa-c894-467e-a07a-2ee0ba308f1f",
+          "uid": "6ce89cda-5dff-432d-af2d-6332863c27d0",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-24",
           "end": "2026-10-27"
         },
         {
-          "uid": "165d9886-cdf9-4487-b6f0-685932546113",
+          "uid": "5e5f720e-8cbc-4c1f-8341-db0d5446ff1a",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-30",
           "end": "2026-11-01"
         },
         {
-          "uid": "a506324f-b610-439d-9ad5-e3bef91fb796",
+          "uid": "b10e4567-354d-48a0-b326-8bdcdd8c069b",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-06",
           "end": "2026-11-09"
         },
         {
-          "uid": "5c99d740-5e80-43ef-bb80-b9069dd25941",
+          "uid": "66277ac5-7428-4cc6-99fa-d130c2547d96",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-13",
           "end": "2026-11-15"
         },
         {
-          "uid": "920ca06b-f309-4215-a406-ec25ad8163bc",
+          "uid": "957366aa-d375-4517-9521-cda36c4d8a3f",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-23",
           "end": "2026-11-28"
         },
         {
-          "uid": "07f97e22-9ba7-469d-94ab-c74ab6831109",
+          "uid": "fbb2a441-4fe2-4f28-bfcb-614a87d775c3",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-12-10",
           "end": "2026-12-14"
         },
         {
-          "uid": "675dfb82-8d11-4166-b244-b3d9006c81cd",
+          "uid": "945afd09-fa92-413b-b624-5d3c0ff55fd0",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-18",
           "end": "2026-12-21"
         },
         {
-          "uid": "134b83b8-a1a6-41a6-91e5-8f32a9a0310a",
+          "uid": "215340f1-b9b2-4a5b-9b13-1fc1b89cc995",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-12-24",
           "end": "2026-12-25"
         },
         {
-          "uid": "87c83dff-e3f4-4374-a443-0d76984b83f6",
+          "uid": "8aab89c1-7b18-4174-a9ee-b28ba9057c70",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-26",
           "end": "2026-12-29"
         },
         {
-          "uid": "a34ba70a-3c8c-4588-b14c-8eb0f6be109f",
+          "uid": "d187a935-ff6a-46a6-8e07-e49cf6fad64b",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-30",
           "end": "2027-01-02"
         },
         {
-          "uid": "cfcd92c9-bf91-4565-824d-8d77a32ab2db",
+          "uid": "1e4ff0b1-9d9a-4883-8b0c-941ae74e4f93",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-08",
           "end": "2027-01-10"
         },
         {
-          "uid": "3d0f60d6-c68b-402b-93d7-6934d1654f39",
+          "uid": "4e2fad4d-7bef-45de-a866-ee93b72b1036",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2027-01-15",
           "end": "2027-01-19"
         },
         {
-          "uid": "92247457-a808-4b50-b61e-75c4f4f91f38",
+          "uid": "00f72d11-00de-4a11-8792-a9e284f4a852",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-22",
           "end": "2027-01-25"
         },
         {
-          "uid": "bcfb1933-34fe-4e6f-9759-7ad873049f48",
+          "uid": "4e33da72-824d-461f-bcf0-de658b73564e",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-27",
           "end": "2027-01-31"
         },
         {
-          "uid": "0ed8217f-4a80-4438-822e-ad086a56f52d",
+          "uid": "74342934-e306-48ed-b6f3-b366b603c75b",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-04",
           "end": "2027-02-07"
         },
         {
-          "uid": "5210aff4-386f-4296-b298-cee255de3bad",
+          "uid": "b7eafa83-3273-460f-909a-42ab72b6d7c6",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-11",
           "end": "2027-02-15"
         },
         {
-          "uid": "29289042-fd94-4362-8ec5-0353b5add194",
+          "uid": "2045ac30-b8b0-4230-a080-ab9e68bc1ceb",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-18",
@@ -1179,308 +1186,308 @@
       "name": "333 Dobie",
       "events": [
         {
-          "uid": "8158ba8a-f7a1-4c83-a9b9-b9c3b66752bb",
+          "uid": "cfc64392-59e3-453e-8fc6-6127e5877c84",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-04",
           "end": "2026-06-07"
         },
         {
-          "uid": "3df12d4f-f8b0-46ad-917b-ff855c3614b4",
+          "uid": "3a9437ba-9444-4e73-9230-36f72ae44780",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-10",
           "end": "2026-06-14"
         },
         {
-          "uid": "bbb2238a-97ef-48fb-84c8-a3d85012a28b",
+          "uid": "b211d8fc-98b0-46b5-aa67-602147de623b",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-07-02",
           "end": "2026-07-05"
         },
         {
-          "uid": "d1f6d559-7f1d-46d2-8fe4-bc11d5613096",
+          "uid": "0e1343cf-66ea-46f0-98c1-2ad471bf95ce",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-07-06",
           "end": "2026-07-09"
         },
         {
-          "uid": "8f68a5ad-fd9b-4cfb-a572-e7ea835981c0",
+          "uid": "655f1726-c4a2-49dc-9129-66c7cf56d521",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-07-13",
           "end": "2026-07-16"
         },
         {
-          "uid": "7bd14de4-3665-4284-9644-a0fe6855cfec",
+          "uid": "a039a2c5-5007-427c-8d8c-3a8cef28cf86",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-07-16",
           "end": "2026-07-17"
         },
         {
-          "uid": "03c89e9e-6449-4ac8-8f8a-e27df26e5b0c",
+          "uid": "76da4f02-d66b-4cdb-9748-f739254fed02",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-07-19",
           "end": "2026-07-20"
         },
         {
-          "uid": "8a226a67-ecd7-4cdd-a24c-5626b3c75ad9",
+          "uid": "436567ee-ff46-4273-b106-ff89b2259e97",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-07-20",
           "end": "2026-07-27"
         },
         {
-          "uid": "3a2bbd1e-14fd-4530-b96b-97588dcb4feb",
+          "uid": "dba62cd1-127b-4eef-acbf-d27d2cc805f0",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-07-31",
           "end": "2026-08-02"
         },
         {
-          "uid": "8b1ab152-d798-47ed-99fe-c7d5b703675e",
+          "uid": "e3c3af48-5e2e-43f8-801c-48a637fb4c39",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-13",
           "end": "2026-08-16"
         },
         {
-          "uid": "c3fe05d7-8944-4d66-aa92-af24f2a09b71",
+          "uid": "327829af-cbab-4723-b4a7-8333966ddfe2",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-04",
           "end": "2026-09-06"
         },
         {
-          "uid": "3120cb26-0e76-4ab6-aace-4453f1993b8d",
+          "uid": "ca9a7b2c-300d-4fb6-9408-1460318df644",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-18",
           "end": "2026-09-20"
         },
         {
-          "uid": "3022edf8-33d9-45ad-a721-84f645c68c61",
+          "uid": "7b4d8da7-5cc0-47ee-a06d-47457952af53",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-02",
           "end": "2026-10-04"
         },
         {
-          "uid": "79236613-cd9a-4196-9e9e-cbed3ea11868",
+          "uid": "162b4fdd-cc69-4f69-a878-b0720130b252",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-06",
           "end": "2026-10-13"
         },
         {
-          "uid": "d31e3d29-8355-4a1e-ba5b-2ea6b0b3e8c7",
+          "uid": "db978cda-c543-42ad-8a15-d88e03fce33c",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-16",
           "end": "2026-10-18"
         },
         {
-          "uid": "eb805099-c1e4-4f41-a971-e86600c05c2c",
+          "uid": "bc3fbc3c-e8d0-423c-af99-22917c4f8a06",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-10-18",
           "end": "2026-10-19"
         },
         {
-          "uid": "7016abd0-29ed-45cf-9eac-d321f1a9c8ee",
+          "uid": "b175ce65-5e39-45bf-9f79-1c5a4ddfa6ca",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-21",
           "end": "2026-10-23"
         },
         {
-          "uid": "2b997e11-fb0a-4325-9f86-fabb0e4eb353",
+          "uid": "3c425513-9513-4eac-a5c8-8b077f117c2c",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-23",
           "end": "2026-10-25"
         },
         {
-          "uid": "2990157d-1cfd-4c70-a655-676122fde1c7",
+          "uid": "e74aeb58-e0cf-44ec-84d4-d87306363bfb",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-30",
           "end": "2026-11-01"
         },
         {
-          "uid": "307eabb0-ee30-438c-a0d6-1191ab8662b5",
+          "uid": "d73d277c-e600-4e42-a23a-9ef7ea5a3701",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-05",
           "end": "2026-11-09"
         },
         {
-          "uid": "b934e016-76f6-4b93-814f-34d30b1bbc54",
+          "uid": "437e83c9-6a85-4fca-9859-39a04d4ef09f",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-13",
           "end": "2026-11-15"
         },
         {
-          "uid": "484f9a12-c735-44d0-a1a7-fd68e89f3b40",
+          "uid": "571ed4a5-b0b5-4d0c-9d17-98795b91f591",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-11-19",
           "end": "2026-11-24"
         },
         {
-          "uid": "0bf0eaef-d75b-436c-b458-a1740942cc1d",
+          "uid": "dbadf162-aa0c-4a11-9ec0-4ca365d0c8fe",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-25",
           "end": "2026-11-29"
         },
         {
-          "uid": "12f3caeb-6561-45bb-b340-4eb9257189c7",
+          "uid": "4ba3370c-963b-42ab-9a9d-071e53fa10da",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-04",
           "end": "2026-12-06"
         },
         {
-          "uid": "c7a317f8-64bc-47b8-aaa6-10a53cd1186b",
+          "uid": "ce2d5c9f-c3c6-4894-9062-30407a5e42ce",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-17",
           "end": "2026-12-21"
         },
         {
-          "uid": "b0a300ea-b632-4b3a-bdd8-ed225894b744",
+          "uid": "bf196e5c-8368-403a-91e0-7181a8898bf1",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-23",
           "end": "2026-12-27"
         },
         {
-          "uid": "198cc13b-3408-4fe5-a66e-e7be183dd1d2",
+          "uid": "a2e518ad-565e-4102-bb80-150ee5c8789a",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-28",
           "end": "2027-01-02"
         },
         {
-          "uid": "755b1bc5-b9cd-4711-bd1b-da5a62e57e2f",
+          "uid": "e1090cd1-dcd6-44bc-be54-3b94c46c2487",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-03",
           "end": "2027-01-05"
         },
         {
-          "uid": "01c51a65-230c-4f01-b235-df1aa897b581",
+          "uid": "0d3412f2-c589-4ecf-b724-1ce0fb1bee7d",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-08",
           "end": "2027-01-10"
         },
         {
-          "uid": "f481441e-93e5-43cf-a385-e7411e125b3b",
+          "uid": "33149b51-1936-494e-a70d-2083d36c2c24",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-10",
           "end": "2027-01-12"
         },
         {
-          "uid": "d71feb24-ae2c-4cde-a37d-1383e6c1498a",
+          "uid": "a3a66a02-8ddf-46f0-a372-bf34334cf5bc",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-14",
           "end": "2027-01-18"
         },
         {
-          "uid": "8db72e7a-bce2-4026-b4e3-235e0b73af3d",
+          "uid": "69533592-797c-4bbb-a512-aa3fba840b65",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-22",
           "end": "2027-01-26"
         },
         {
-          "uid": "685ebe22-57b2-424f-9f9e-99a26f425bf8",
+          "uid": "acbcd91b-6048-4ef4-b5c1-60148391c573",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-27",
           "end": "2027-01-29"
         },
         {
-          "uid": "fa6670c0-fb35-4dd5-9518-00fd450b0b8f",
+          "uid": "fdb661f9-f664-4484-86c9-5975e45c3a4e",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-29",
           "end": "2027-01-31"
         },
         {
-          "uid": "2a26cc13-faa1-44c0-a6fe-4f02154ea430",
+          "uid": "2bd10ba0-11d2-4a1a-aa54-43a896c72fa4",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-01-31",
           "end": "2027-02-03"
         },
         {
-          "uid": "d4d09fef-4178-4461-b158-13a4f63164cc",
+          "uid": "3773fce8-1455-4a8f-a275-5a087fd043c7",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-03",
           "end": "2027-02-05"
         },
         {
-          "uid": "c11be6ac-9837-4882-9d0f-9029c09bb3ba",
+          "uid": "c0ec6622-d0ce-4758-9424-7a162dcc55de",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-05",
           "end": "2027-02-07"
         },
         {
-          "uid": "95bd8209-c973-4646-97d6-6b2d05e91b21",
+          "uid": "f2a62fa3-6658-423e-ab2a-2fc9dae62905",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-07",
           "end": "2027-02-09"
         },
         {
-          "uid": "71864550-f5fc-4cbc-a8ef-85baa5871d00",
+          "uid": "1c73e073-4521-4ced-8fb6-daf16ce96088",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-10",
           "end": "2027-02-13"
         },
         {
-          "uid": "7bdb6ab5-9a1d-4fc4-9baa-118c9bb2a5f0",
+          "uid": "2d8038d8-a17f-4554-a530-8c8ce4e7d021",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-13",
           "end": "2027-02-15"
         },
         {
-          "uid": "bfea119a-6424-4629-8e79-390c61213615",
+          "uid": "f0df0c5a-4a83-44ef-8432-685bf2d0caf5",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-15",
           "end": "2027-02-19"
         },
         {
-          "uid": "d8a38a7e-d6a6-4169-ad81-fd8a77db5e08",
+          "uid": "04e0be58-0c1b-410b-8db4-9314f0685de4",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-19",
           "end": "2027-02-21"
         },
         {
-          "uid": "365cc68e-c34f-434d-8692-563300c884ec",
+          "uid": "990ff6f4-0386-4a72-b4e6-333e3432a77d",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-02-26",
           "end": "2027-02-28"
         },
         {
-          "uid": "18c4995a-cc27-4820-9b76-ba6c42a4cc84",
+          "uid": "3468c3c1-912a-46a2-99da-97b943154c92",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2027-03-05",
@@ -1492,214 +1499,221 @@
       "name": "1923 High Ridge",
       "events": [
         {
-          "uid": "fd03ace7-f8cc-4282-91f4-8ea8191613cb",
+          "uid": "2a83d667-8bf1-42ec-8256-4bafe2d9458e",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-06-05",
           "end": "2026-06-08"
         },
         {
-          "uid": "848e801d-4050-4b3f-a6e9-6e51be021beb",
+          "uid": "9b4c3f81-63a5-4a6b-aaac-fdabf2c24ceb",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-08",
           "end": "2026-06-11"
         },
         {
-          "uid": "2766a6e2-318a-4c7e-b645-acbca7dc08f3",
+          "uid": "b4666d45-c584-4487-9de0-8394ed9942fc",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-11",
           "end": "2026-06-14"
         },
         {
-          "uid": "7c9539d7-7de1-4baf-b0a9-d168cf86ff56",
+          "uid": "7f524d52-9925-41e7-b445-e1a6c6f7d777",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-19",
           "end": "2026-06-22"
         },
         {
-          "uid": "80d48a5e-6fdb-42d3-9aa8-9bf78b1c9fac",
+          "uid": "9ede329b-9824-455f-9d43-9e2dba06fb58",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-22",
           "end": "2026-06-25"
         },
         {
-          "uid": "24fd7bf6-6665-465d-be3f-9b385f642f46",
+          "uid": "d2be4d3a-fbec-42c4-8cfd-0de99a203b1f",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-06-25",
           "end": "2026-06-28"
         },
         {
-          "uid": "e0dc04ca-bd1e-4bca-8e5c-e5d7aec70aa2",
+          "uid": "2543a479-ed3d-4b79-beea-8002a561d4ba",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-07-01",
           "end": "2026-07-31"
         },
         {
-          "uid": "094b0bc4-6992-4d4c-97a9-9b3457fd219a",
+          "uid": "ba3f56c2-9470-40a2-902b-dbf0a18970b0",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-07-31",
           "end": "2026-08-03"
         },
         {
-          "uid": "41fb6869-5298-4341-8a07-a0a7fbf3a76d",
+          "uid": "a495aa5e-7083-4e19-9913-09606511c059",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-07",
           "end": "2026-08-15"
         },
         {
-          "uid": "1b569562-1e3d-4bf2-aa1d-9154a3ae463f",
+          "uid": "c75db87c-13b8-4c9c-b967-d0b73a3db0da",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-15",
           "end": "2026-08-24"
         },
         {
-          "uid": "3a2fc740-7cd1-4321-b584-b8b83d0d4e0a",
+          "uid": "ea3cabe3-8dd0-4b06-a2dc-9a8e427aef1e",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-24",
           "end": "2026-08-27"
         },
         {
-          "uid": "2ac08dda-b677-42fe-a553-11f3d594678f",
+          "uid": "fed67b1b-1cc5-417c-9824-a8a5d4f840a3",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-08-28",
           "end": "2026-09-04"
         },
         {
-          "uid": "9d924259-6b3f-4665-9c51-c7d725e4a53e",
+          "uid": "30f1419a-6a99-49be-9adc-16ebd0402488",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-09-04",
           "end": "2026-09-15"
         },
         {
-          "uid": "4a865db0-b49c-48b2-8651-15081ceb5c22",
+          "uid": "1e10290d-29f9-4703-b38e-30238687e219",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-16",
           "end": "2026-09-19"
         },
         {
-          "uid": "235ca61c-d8f2-42bd-9262-090693e6f567",
+          "uid": "ff8bfa9f-70a2-4adb-9b7a-941e16f68711",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-19",
           "end": "2026-09-21"
         },
         {
-          "uid": "0d6e4585-f373-434f-92b2-3c1e7a84bbd0",
+          "uid": "252423ac-9d9a-4aab-b808-d215c7627ff8",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-25",
           "end": "2026-09-27"
         },
         {
-          "uid": "880342c9-0eb0-4973-a721-cd75437cc359",
+          "uid": "1c90d0ea-1829-4cd2-b635-6d81180c5dda",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-09-28",
           "end": "2026-10-01"
         },
         {
-          "uid": "3f35e4b0-ebd9-4c81-95d9-d90fbe31c862",
+          "uid": "c4934de9-55cc-4227-ad2f-2789b3c1d349",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-02",
           "end": "2026-10-05"
         },
         {
-          "uid": "12ae1f97-798d-4abe-94f8-07d43a8ea982",
+          "uid": "2a420d83-1198-46d9-beec-2a8fea3ec88d",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-08",
           "end": "2026-10-13"
         },
         {
-          "uid": "c5a79cc7-22e6-4fe1-98cb-ac6f166ece9f",
+          "uid": "9ba3f244-885e-47bf-961d-c64dcb4c4ae3",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-15",
           "end": "2026-10-17"
         },
         {
-          "uid": "08b9381b-608e-4594-8868-d21530652703",
+          "uid": "e8aca514-7b50-4599-b735-cba7199b4e5f",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-17",
           "end": "2026-10-19"
         },
         {
-          "uid": "e77ccc74-0458-42f2-a52d-632b3e11bc2f",
+          "uid": "48f3e1f7-fce1-40f2-8fe5-b50aabe4410d",
           "summary": "Owner Block",
           "type": "closed",
           "start": "2026-10-19",
           "end": "2026-10-20"
         },
         {
-          "uid": "8c406166-9f6d-4909-9ea4-9566d9e33dd9",
+          "uid": "d0a6a480-9ee9-4283-a9a0-6fda297c2cfa",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-23",
           "end": "2026-10-29"
         },
         {
-          "uid": "a6fd7163-5ff7-44e8-ba3f-2f7ac33df91b",
+          "uid": "43d7f1a8-c5a1-466a-b43d-8c53a5e49df2",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-10-31",
           "end": "2026-11-07"
         },
         {
-          "uid": "ef15f358-728c-41a5-adba-ea6f5acb13b0",
+          "uid": "cc70c76b-4fce-4337-b069-0a364ed6ee02",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-07",
           "end": "2026-11-10"
         },
         {
-          "uid": "0a462e3d-dab3-42d9-a4ba-75fc391ed990",
+          "uid": "9ad9a1a5-0d65-4daf-a8bc-8194fef6f462",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-12",
           "end": "2026-11-15"
         },
         {
-          "uid": "7a598309-816e-4527-a4e4-6083fb9e2609",
+          "uid": "057520ab-ec3f-4cb6-8a2b-7ef61a6d8b98",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-17",
           "end": "2026-11-25"
         },
         {
-          "uid": "9193cccf-d2ef-40fa-bc05-5af1161cc4ef",
+          "uid": "638ba5d2-e280-4078-a7a3-ccc26df749b9",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-25",
           "end": "2026-11-28"
         },
         {
-          "uid": "132b9006-fb96-44f4-b739-c5f5b330219e",
+          "uid": "21630a70-f57c-4b38-a9c8-5533ba021aef",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-11-28",
           "end": "2026-12-01"
         },
         {
-          "uid": "e6f4a8c7-777a-4dc2-aafe-11cc68049d4a",
+          "uid": "1a0d4c86-6518-46ad-adb0-cf897bfdde42",
           "summary": "Reservation",
           "type": "reservation",
           "start": "2026-12-22",
           "end": "2026-12-26"
+        },
+        {
+          "uid": "a540350c-b0ca-4036-9cce-ce00e2234846",
+          "summary": "Reservation",
+          "type": "reservation",
+          "start": "2026-12-26",
+          "end": "2026-12-30"
         }
       ]
     }
