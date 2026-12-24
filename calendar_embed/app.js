@@ -687,17 +687,9 @@ function renderSingleProperty(property) {
 
 async function loadData() {
   try {
-    if (window.__CALENDAR_DATA__) {
-      calendarData = window.__CALENDAR_DATA__;
-    } else {
-      const response = await fetch('./calendar_data.json');
-      if (!response.ok) {
-        throw new Error(`Failed to load data: ${response.status}`);
-      }
-      calendarData = await response.json();
-    }
+    calendarData = window.__CALENDAR_DATA__;
 
-    if (!calendarData || !calendarData.properties) {
+    if (!calendarData || !Array.isArray(calendarData.properties)) {
       throw new Error('Calendar data missing or invalid.');
     }
 

@@ -1,8 +1,13 @@
+import json
+import re
 import unittest
-
 from datetime import date
+from pathlib import Path
 
+import build_calendar_data
 from build_calendar_data import _add_placeholders, _is_buffer_block, _is_preparation_time
+
+REPO_ROOT = Path(__file__).resolve().parent
 
 
 class PlaceholderPropertiesTest(unittest.TestCase):
@@ -46,6 +51,44 @@ class MinimumStayTest(unittest.TestCase):
     def test_two_night_stay_and_one_night_owner_block_stay(self):
         self.assertFalse(_is_buffer_block("J*** S****", date(2026, 10, 2), date(2026, 10, 4)))
         self.assertFalse(_is_buffer_block("Closed Period", date(2026, 4, 12), date(2026, 4, 13)))
+
+
+class CalendarEmbedBundleTest(unittest.TestCase):
+    def test_stale_embed_json_fallback_is_retired(self):
+        self.assertFalse((REPO_ROOT / "calendar_embed" / "calendar_data.json").exists())
+
+    def test_app_js_uses_live_window_data_without_stale_json_fallback(self):
+        app_js = (REPO_ROOT / "calendar_embed" / "app.js").read_text(encoding="utf-8")
+        self.assertIn("window.__CALENDAR_DATA__", app_js)
+        self.assertNotIn("calendar_data.json", app_js)
+
+    def test_pages_workflow_guards_against_stale_embed_json(self):
+        workflow = (REPO_ROOT / ".github" / "workflows" / "pages.yml").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn("test -s calendar_embed/calendar_data.js", workflow)
+        self.assertIn("test ! -e calendar_embed/calendar_data.json", workflow)
+
+    def test_root_json_and_embed_js_rosters_match_and_match_builder_defaults(self):
+        self.assertEqual(build_calendar_data.OUTPUT_JSON, "calendar_data.json")
+        self.assertEqual(build_calendar_data.OUTPUT_JS, "calendar_embed/calendar_data.js")
+        root_data = json.loads((REPO_ROOT / "calendar_data.json").read_text(encoding="utf-8"))
+        js_text = (REPO_ROOT / "calendar_embed" / "calendar_data.js").read_text(
+            encoding="utf-8"
+        )
+        match = re.fullmatch(
+            r"\s*window\.__CALENDAR_DATA__\s*=\s*(\{.*\})\s*;\s*",
+            js_text,
+            flags=re.DOTALL,
+        )
+        self.assertIsNotNone(match)
+        js_data = json.loads(match.group(1))
+        root_names = [prop["name"] for prop in root_data["properties"]]
+        js_names = [prop["name"] for prop in js_data["properties"]]
+        self.assertEqual(js_names, root_names)
+        self.assertEqual(len(root_names), 10)
+        self.assertNotIn("327 Crawfords Edge", root_names)
+        self.assertNotIn("61 Bear Run", root_names)
 
 
 if __name__ == "__main__":
