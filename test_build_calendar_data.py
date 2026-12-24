@@ -1,5 +1,7 @@
 import json
 import re
+import subprocess
+import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
@@ -55,7 +57,9 @@ class MinimumStayTest(unittest.TestCase):
 
 class CalendarEmbedBundleTest(unittest.TestCase):
     def test_stale_embed_json_fallback_is_retired(self):
-        self.assertFalse((REPO_ROOT / "calendar_embed" / "calendar_data.json").exists())
+        retired = REPO_ROOT / "calendar_embed" / "calendar_data.json"
+        self.assertFalse(retired.exists())
+        self.assertFalse(retired.is_symlink())
 
     def test_app_js_uses_live_window_data_without_stale_json_fallback(self):
         app_js = (REPO_ROOT / "calendar_embed" / "app.js").read_text(encoding="utf-8")
@@ -67,7 +71,25 @@ class CalendarEmbedBundleTest(unittest.TestCase):
             encoding="utf-8"
         )
         self.assertIn("test -s calendar_embed/calendar_data.js", workflow)
-        self.assertIn("test ! -e calendar_embed/calendar_data.json", workflow)
+        self.assertIn(
+            "test ! -e calendar_embed/calendar_data.json && test ! -L calendar_embed/calendar_data.json",
+            workflow,
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            embed = Path(tmp) / "calendar_embed"
+            embed.mkdir()
+            dangling = embed / "calendar_data.json"
+            dangling.symlink_to("nonexistent_target.json")
+            res = subprocess.run(
+                [
+                    "sh",
+                    "-c",
+                    "test ! -e calendar_embed/calendar_data.json && test ! -L calendar_embed/calendar_data.json",
+                ],
+                cwd=tmp,
+                check=False,
+            )
+            self.assertNotEqual(res.returncode, 0)
 
     def test_root_json_and_embed_js_rosters_match_and_match_builder_defaults(self):
         self.assertEqual(build_calendar_data.OUTPUT_JSON, "calendar_data.json")

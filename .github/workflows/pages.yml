@@ -42,7 +42,7 @@ jobs:
       - name: Verify live calendar bundle
         run: |
           test -s calendar_embed/calendar_data.js
-          test ! -e calendar_embed/calendar_data.json
+          test ! -e calendar_embed/calendar_data.json && test ! -L calendar_embed/calendar_data.json
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
