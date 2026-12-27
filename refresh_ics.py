@@ -24,6 +24,24 @@ from notion_sync_calendar import _load_env_file  # the shared .env loader
 TIMEOUT = 30
 
 
+def _prune_stale_ics_files(directory, active_names):
+    """Remove obsolete '* - availability.ics' files not present in active_names."""
+    suffix = " - availability.ics"
+    active = {name.strip() for name in active_names if isinstance(name, str) and name.strip()}
+    removed = []
+    for entry in sorted(os.listdir(directory)):
+        if not entry.endswith(suffix):
+            continue
+        prop_name = entry[: -len(suffix)].strip()
+        if prop_name in active:
+            continue
+        path = os.path.join(directory, entry)
+        if os.path.isfile(path):
+            os.unlink(path)
+            removed.append(entry)
+    return removed
+
+
 def main():
     # Load .env BEFORE importing build_calendar_data: its SMTP_*/ALERT_* module
     # constants are read from os.environ at import time.
@@ -77,6 +95,9 @@ def main():
         finally:
             if os.path.exists(tmp):
                 os.unlink(tmp)
+    removed = _prune_stale_ics_files(HERE, staged.keys())
+    if removed:
+        print(f"refresh_ics: removed {len(removed)} obsolete feed(s): {', '.join(removed)}")
     print(f"refresh_ics: {len(staged)} feeds refreshed")
     return 0
 

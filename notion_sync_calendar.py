@@ -131,7 +131,35 @@ def _stable_uid(event):
     return hashlib.sha1(key.encode("utf-8")).hexdigest()
 
 
-def _collect_events():
+def _configured_active_properties():
+    """Return active property names from ICS_URLS_JSON, or None when unset.
+
+    Fails closed on malformed ICS_URLS_JSON so a broken config never silently
+    produces an empty event list under ARCHIVE_MISSING=true.
+    """
+    raw = os.getenv("ICS_URLS_JSON")
+    if raw is None or not raw.strip():
+        return None
+    try:
+        feeds = json.loads(raw)
+    except ValueError as exc:
+        raise ValueError("ICS_URLS_JSON is not valid JSON") from exc
+    if not isinstance(feeds, dict) or not feeds:
+        raise ValueError("ICS_URLS_JSON must be a non-empty {name: url} JSON object")
+    active = {
+        name.strip()
+        for name in feeds
+        if isinstance(name, str) and name.strip()
+    }
+    if not active:
+        raise ValueError("ICS_URLS_JSON contains no non-empty property names")
+    return active
+
+
+def _collect_events(active_properties=None):
+    if active_properties is None:
+        active_properties = _configured_active_properties()
+
     pattern = os.path.join(ICS_DIR, ICS_GLOB)
     paths = sorted(glob.glob(pattern))
     if not paths:
@@ -139,18 +167,33 @@ def _collect_events():
         return []
 
     all_events = []
+    seen_properties = set()
     for path in paths:
         property_name = os.path.basename(path)
         if property_name.lower().endswith(".ics"):
             property_name = property_name[:-4]
         property_name = property_name.replace(" - availability", "").strip()
 
+        if active_properties is not None and property_name not in active_properties:
+            LOG.info(
+                "Skipping unconfigured/obsolete .ics feed: %s (%s)",
+                os.path.basename(path),
+                property_name,
+            )
+            continue
+
+        seen_properties.add(property_name)
         for event in _parse_ics_file(path):
             event["property"] = property_name
             # Replace the per-download rotating uid with the stable identity —
             # everything downstream (titles, matching, archiving) keys off this.
             event["uid"] = _stable_uid(event)
             all_events.append(event)
+
+    if active_properties is not None:
+        missing = sorted(active_properties - seen_properties)
+        if missing:
+            LOG.warning("Configured active feeds missing on disk: %s", ", ".join(missing))
 
     return all_events
 
@@ -163,23 +206,56 @@ def _notion_headers():
     }
 
 
+RETRYABLE_STATUS_CODES = {429, 502, 503, 504}
+
+
 def _notion_request(method, path, payload=None, params=None):
     url = f"https://api.notion.com/v1{path}"
-    for attempt in range(6):
-        response = requests.request(
-            method,
-            url,
-            headers=_notion_headers(),
-            json=payload,
-            params=params,
-            timeout=30,
-        )
-        if response.status_code == 429:
+    max_attempts = 6
+    last_exc = None
+    for attempt in range(max_attempts):
+        try:
+            response = requests.request(
+                method,
+                url,
+                headers=_notion_headers(),
+                json=payload,
+                params=params,
+                timeout=30,
+            )
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
+            last_exc = exc
+            if attempt + 1 >= max_attempts:
+                raise RuntimeError(
+                    f"Notion API request failed after {max_attempts} attempts: {exc}"
+                ) from exc
+            sleep_for = min(2 ** attempt, 30)
+            LOG.warning(
+                "Notion request %s %s failed (%s); retrying in %ss",
+                method,
+                path,
+                type(exc).__name__,
+                sleep_for,
+            )
+            time.sleep(sleep_for)
+            continue
+
+        if response.status_code in RETRYABLE_STATUS_CODES:
+            if attempt + 1 >= max_attempts:
+                raise RuntimeError(
+                    f"Notion API error {response.status_code}: {response.text}"
+                )
             retry_after = response.headers.get("Retry-After")
-            sleep_for = 2 ** attempt
-            if retry_after and retry_after.isdigit():
-                sleep_for = int(retry_after)
-            LOG.warning("Notion rate limit hit; sleeping %ss", sleep_for)
+            sleep_for = min(2 ** attempt, 30)
+            if response.status_code == 429 and retry_after and retry_after.isdigit():
+                sleep_for = max(1, int(retry_after))
+            LOG.warning(
+                "Notion API %s on %s %s; sleeping %ss",
+                response.status_code,
+                method,
+                path,
+                sleep_for,
+            )
             time.sleep(sleep_for)
             continue
         if not (200 <= response.status_code < 300):
@@ -187,7 +263,7 @@ def _notion_request(method, path, payload=None, params=None):
                 f"Notion API error {response.status_code}: {response.text}"
             )
         return response.json()
-    raise RuntimeError("Notion API error: too many retries")
+    raise RuntimeError(f"Notion API error: too many retries ({last_exc})")
 
 
 def _create_database(parent_page_id):
@@ -225,13 +301,26 @@ def _query_database(database_id):
     return results
 
 
+def _rich_text_value(rich):
+    if not isinstance(rich, list):
+        return ""
+    parts = []
+    for item in rich:
+        if not isinstance(item, dict):
+            continue
+        text = item.get("plain_text")
+        if text is None:
+            text_obj = item.get("text")
+            if isinstance(text_obj, dict):
+                text = text_obj.get("content")
+        if text is not None:
+            parts.append(str(text))
+    return "".join(parts)
+
+
 def _extract_uid_from_page(page):
     props = page.get("properties") or {}
-    uid_prop = props.get("UID") or {}
-    rich = uid_prop.get("rich_text") or []
-    if rich and isinstance(rich, list):
-        return rich[0].get("plain_text") or ""
-    return ""
+    return _prop_text(props, "UID")
 
 
 def _build_page_payload(event, sync_time):
@@ -249,7 +338,7 @@ def _build_page_payload(event, sync_time):
     title = f"{title_prefix}{_slug_uid(uid)}"
 
     stay_range = {"start": dtstart.isoformat()}
-    if stay_end:
+    if stay_end and stay_end > dtstart:
         stay_range["end"] = stay_end.isoformat()
 
     return {
@@ -269,10 +358,11 @@ def _build_page_payload(event, sync_time):
 
 def _prop_text(props, name):
     prop = props.get(name) or {}
-    rich = prop.get("rich_text") or prop.get("title") or []
-    if rich and isinstance(rich, list):
-        return rich[0].get("plain_text") or ""
-    return ""
+    if not isinstance(prop, dict):
+        return ""
+    if "rich_text" in prop:
+        return _rich_text_value(prop.get("rich_text"))
+    return _rich_text_value(prop.get("title"))
 
 
 def _prop_select(props, name):
@@ -291,6 +381,26 @@ def _prop_date(props, name):
     return None, None
 
 
+def _normalize_date_value(value):
+    if not value:
+        return None
+    text = str(value).strip()
+    if not text:
+        return None
+    if re.match(r"^\d{4}-\d{2}-\d{2}(?:[T\s].*)?$", text):
+        return text[:10]
+    parsed = _parse_date(text)
+    return parsed.isoformat() if parsed else text
+
+
+def _normalize_date_range(start, end):
+    norm_start = _normalize_date_value(start)
+    norm_end = _normalize_date_value(end)
+    if norm_end == norm_start:
+        norm_end = None
+    return norm_start, norm_end
+
+
 def _page_needs_update(page, desired_props):
     props = page.get("properties") or {}
 
@@ -305,18 +415,18 @@ def _page_needs_update(page, desired_props):
     if _prop_text(props, "Source") != _prop_text(desired_props, "Source"):
         return True
 
-    stay_start, stay_end = _prop_date(props, "Stay")
-    desired_stay_start, desired_stay_end = _prop_date(desired_props, "Stay")
-    if stay_start != desired_stay_start or stay_end != desired_stay_end:
+    if _normalize_date_range(*_prop_date(props, "Stay")) != _normalize_date_range(
+        *_prop_date(desired_props, "Stay")
+    ):
         return True
 
-    checkin_start, _ = _prop_date(props, "Check-in")
-    desired_checkin, _ = _prop_date(desired_props, "Check-in")
+    checkin_start, _ = _normalize_date_range(*_prop_date(props, "Check-in"))
+    desired_checkin, _ = _normalize_date_range(*_prop_date(desired_props, "Check-in"))
     if checkin_start != desired_checkin:
         return True
 
-    checkout_start, _ = _prop_date(props, "Check-out")
-    desired_checkout, _ = _prop_date(desired_props, "Check-out")
+    checkout_start, _ = _normalize_date_range(*_prop_date(props, "Check-out"))
+    desired_checkout, _ = _normalize_date_range(*_prop_date(desired_props, "Check-out"))
     if checkout_start != desired_checkout:
         return True
 
